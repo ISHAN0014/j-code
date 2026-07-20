@@ -7,6 +7,7 @@ public class Main{
      
      Scanner scanner = new Scanner(System.in);
      Random random= new Random();
+     
 
      int numofdice;
      
